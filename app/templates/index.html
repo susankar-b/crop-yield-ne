@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>NE India Crop Yield Prediction</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='css/main.css') }}"
+  />
+</head>
+<body>
+  <div class="output">
+    <h1>NE India Crop Yield Prediction</h1>
+
+    <form onsubmit="event.preventDefault(); predict();">
+      <label for="stateName">State:</label>
+      <select id="stateName" onchange="stateSelected()"></select>
+
+      <label for="districtName">District:</label>
+      <select id="districtName"></select>
+
+      <label for="season">Season:</label>
+      <select id="season"></select>
+
+      <label for="crop">Crop (optional):</label>
+      <select id="crop"></select>
+
+      <label for="year">Year:</label>
+      <input type="number" id="year" value="2020" />
+
+      <button type="submit">Predict</button>
+    </form>
+
+    
+    <div class="weather-box">
+    <h3>Live Weather Data</h3>
+    <p>Temperature: <span id="tempValue"></span> °C</p>
+    <p>Rainfall: <span id="rainValue"></span> mm</p>
+    </div>
+
+    <div class="results">
+      <p>Predicted yield (tonnes/hectare):</p>
+      <div id="results">Fill the form and click Predict.</div>
+    </div>
+
+    <hr style="margin: 24px 0; border-color: #1f2937;" />
+
+    <div class="algo-section">
+      <h2>Algorithm Comparison</h2>
+      <p>
+        Models trained on Northeast India data. XGBoost is used in this app;
+        metrics (MSE, MAE, RMSE, R²) are shown for all algorithms.
+      </p>
+      <div id="algo-metrics">Loading algorithm metrics...</div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

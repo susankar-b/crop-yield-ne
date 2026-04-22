@@ -1,0 +1,101 @@
+district_city_map = {
+
+# ---------------- ASSAM ----------------
+"BAKSA": "Guwahati",
+"BARPETA": "Barpeta",
+"BONGAIGAON": "Bongaigaon",
+"CACHAR": "Silchar",
+"CHIRANG": "Bongaigaon",
+"DARRANG": "Mangaldoi",
+"DHEMAJI": "Dhemaji",
+"DHUBRI": "Dhubri",
+"DIBRUGARH": "Dibrugarh",
+"GOALPARA": "Goalpara",
+"GOLAGHAT": "Golaghat",
+"HAILAKANDI": "Hailakandi",
+"JORHAT": "Jorhat",
+"KAMRUP": "Guwahati",
+"KAMRUP METRO": "Guwahati",
+"KARBI ANGLONG": "Diphu",
+"KARIMGANJ": "Karimganj",
+"KOKRAJHAR": "Kokrajhar",
+"LAKHIMPUR": "North Lakhimpur",
+"MAJULI": "Jorhat",
+"MORIGAON": "Morigaon",
+"NAGAON": "Nagaon",
+"NALBARI": "Nalbari",
+"SIVASAGAR": "Sivasagar",
+"SONITPUR": "Tezpur",
+"TINSUKIA": "Tinsukia",
+"UDALGURI": "Udalguri",
+
+# ---------------- TRIPURA ----------------
+"WEST TRIPURA": "Agartala",
+"SOUTH TRIPURA": "Udaipur",
+"NORTH TRIPURA": "Dharmanagar",
+"DHALAI": "Ambassa",
+"GOMATI": "Udaipur",
+"KHOWAI": "Khowai",
+"SEPAHIJALA": "Bishalgarh",
+"UNAKOTI": "Kailashahar",
+
+# ---------------- MEGHALAYA ----------------
+"EAST KHASI HILLS": "Shillong",
+"WEST KHASI HILLS": "Nongstoin",
+"RI BHOI": "Nongpoh",
+"EAST JAINTIA HILLS": "Khliehriat",
+"WEST JAINTIA HILLS": "Jowai",
+"WEST GARO HILLS": "Tura",
+"SOUTH GARO HILLS": "Baghmara",
+"NORTH GARO HILLS": "Resubelpara",
+"SOUTH WEST GARO HILLS": "Ampati",
+
+# ---------------- MANIPUR ----------------
+"IMPHAL WEST": "Imphal",
+"IMPHAL EAST": "Imphal",
+"BISHNUPUR": "Bishnupur",
+"THOUBAL": "Thoubal",
+"CHANDEL": "Chandel",
+"SENAPATI": "Senapati",
+"UKHRUL": "Ukhrul",
+"TAMENGLONG": "Tamenglong",
+"CHURACHANDPUR": "Churachandpur",
+
+# ---------------- MIZORAM ----------------
+"AIZAWL": "Aizawl",
+"LUNGLEI": "Lunglei",
+"CHAMPHAI": "Champhai",
+"KOLASIB": "Kolasib",
+"MAMIT": "Mamit",
+"SAIHA": "Saiha",
+"LAWNGTLAI": "Lawngtlai",
+"SERCHHIP": "Serchhip",
+
+# ---------------- NAGALAND ----------------
+"DIMAPUR": "Dimapur",
+"KOHIMA": "Kohima",
+"MOKOKCHUNG": "Mokokchung",
+"WOKHA": "Wokha",
+"ZUNHEBOTO": "Zunheboto",
+"PHEK": "Phek",
+"MON": "Mon",
+"TUENSANG": "Tuensang",
+"KIPHIRE": "Kiphire",
+
+# ---------------- SIKKIM ----------------
+"EAST SIKKIM": "Gangtok",
+"WEST SIKKIM": "Gyalshing",
+"NORTH SIKKIM": "Mangan",
+"SOUTH SIKKIM": "Namchi",
+
+# ---------------- ARUNACHAL PRADESH ----------------
+"ITANAGAR": "Itanagar",
+"TAWANG": "Tawang",
+"WEST KAMENG": "Bomdila",
+"EAST SIANG": "Pasighat",
+"LOWER SUBANSIRI": "Ziro",
+"UPPER SUBANSIRI": "Daporijo",
+"PAPUM PARE": "Itanagar",
+"LOHIT": "Tezu",
+"TIRAP": "Khonsa"
+}
