@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = "aa724e5df57ddfc365fd7484f9abf81a"
+API_KEY = "MY_API_KEY"
 from app.district_city_map import district_city_map
 
 def get_weather_data(district):
